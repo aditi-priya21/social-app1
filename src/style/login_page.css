@@ -1,0 +1,36 @@
+ .outer_box{
+      height: auto;
+      width: 35vw;
+      display: flex;
+     border-radius: 20%;
+      align-items: center;
+      flex-direction: column;
+      transition: transform 0.3s ease;
+      border: 2px solid blue;
+      padding: 1vw;
+    }
+    .outer_box:hover,input:hover,button:hover,.button:hover{
+      transform: translateY(-2px);
+    }
+    input{
+      height: 5vw;
+      width: 24vw;
+      border-radius: 15%;
+       transition: transform 0.3s ease;
+    }
+    button{
+            height: 5vw;
+      width: 23vw;
+      border-radius: 15%;
+      background: blue;
+       transition: transform 0.3s ease;
+    }
+    .button{
+height: auto;
+width: 24vw;
+background-color: aliceblue;
+border-radius: 20%;
+margin-top: 1vw;
+cursor: pointer;
+ transition: transform 0.3s ease;
+    }

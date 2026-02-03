@@ -1,0 +1,23 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    height: auto;
+    width: 25vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid blue;
+    border-radius: 25%;
+    box-shadow: 0px 2px 12px blue;
+    transition: transform 0.3s ease;
+    margin: 7px;
+   
+}
+
+.box:hover {
+    transform: translateY(-3px);
+}

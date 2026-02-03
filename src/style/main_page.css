@@ -1,0 +1,180 @@
+body{
+  background-color: #126fcd;
+  font-family: 'Segoe UI', sans-serif;
+  color: #111827;
+  width: 100vw;
+}
+input{
+  text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+.iconBox{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.smallDot{
+  height: 6px;
+  width: 6px;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+.linkBtn{
+  text-decoration: none;
+  color: blue;
+}
+
+.priceBox{
+  display: flex;
+  gap: 5px;
+}
+
+.newPrice{
+  color: red;
+}
+
+.oldPrice{
+  text-decoration: line-through;
+  color: black;
+}
+
+
+
+
+.button{
+  text-align: center;
+
+}
+.nav{
+    height: auto;
+    width: 100vw;
+    background-color: rgb(165, 212, 22);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+    gap: 5vw;
+}
+.iconClass{
+    display: flex;
+    gap: 3vw;
+}
+.it-em{
+    display: flex;
+    justify-content: space-around;
+
+    background-color: pink;
+}
+.container img{
+    height: 5vw;
+    width: 5vw;
+    border-radius: 40%;
+}
+.container{
+    display: flex;
+    justify-content: space-around;
+    background-color: violet;
+    padding: 1vw;
+
+}
+.container_box{
+    display: flex;
+    align-items: center;
+    background-color: #f3f5f9;
+    border-radius: 20%;
+    gap: 2vw;
+    width: 20vw;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+.container_box:hover{
+  transform: scale(1.05);
+}
+.sideBar img{
+height: 5vw;
+width: 5vw;
+margin:1vw;
+border-radius: 20%;
+}
+.sideBar{
+    height: auto;
+    width: 22vw;
+    display: flex;
+    gap: 2vw;
+    align-items: center;
+    background-color: #b212af;
+    border-radius: 20%;
+}
+.main{
+  border: 1px solid;
+    width: 25vw;
+    display: flex;
+align-items: center;
+border-radius: 20%;
+    gap: 2vw;
+    flex-direction: column;
+}
+.section img{
+height: 5vw;
+width: 5vw;
+border-radius: 20%;
+}
+.inside_section{
+    display: flex;
+    gap: 1vw;
+    align-items: center;
+background-color: pink;
+transition: tranform 0.3s ease;
+  box-shadow: 0px 4px 12px rgb(172, 9, 9);
+    border-radius: 20%;
+   height: auto;
+   width: 22vw;
+   margin: 4px;
+}
+.inside_section:hover{
+  transform: translateY(-5px);
+  box-shadow: 0px 4px 12px black;
+}
+.section{
+    display: flex;
+    flex-wrap: wrap;
+border-radius: 20%;
+justify-content: center;
+}
+.middle{
+  display: flex;
+}
+.wrap{
+  box-sizing: border-box;
+  height: auto;
+  width: 23vw;
+  border: 1px solid black;
+   transition: transform 0.3s ease;
+}
+.wrap:hover{
+  transform: scale(0.8);
+
+}
+.wrap img{
+  height: 23vw;
+  width: 23vw;
+}
+.outerWrap{
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-around ;
+ 
+}
+

@@ -1,0 +1,112 @@
+/* ✅ NAVBAR */
+nav {
+  width: 100%;
+  background-color: brown;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  color: white;
+}
+
+.navIcon, .account {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.option {
+  background-color: brown;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* ✅ PRODUCT GRID */
+.picture {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  padding: 20px;
+}
+
+.picture img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.picture img:hover {
+  transform: scale(1.05);
+}
+
+/* ✅ Single product box */
+.picture1 {
+  text-align: center;
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.picture1 button {
+  background: brown;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  cursor: pointer;
+  margin: 5px;
+  border-radius: 5px;
+}
+
+.picture1 button:hover {
+  background: rgb(120, 0, 0);
+}
+
+/* ✅ Footer or contact sections */
+.contact, .phone {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 10px;
+  background-color: pink;
+  padding: 10px;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 1024px) {
+  .picture img {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .picture img {
+    width: 160px;
+    height: 160px;
+  }
+}
+
+@media (max-width: 480px) {
+  .picture img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .picture1 {
+    padding: 5px;
+  }
+
+  .picture1 button {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}
